@@ -1,0 +1,85 @@
+What is DevOps?
+DevOps is a Process of Building,Depolying and Testing
+Written by Developer on the same day Instead of Doing
+After Complete Development.We Can Achieve this uisng
+of CI/CD(Continuous Integration and Continuous Development).
+-----------------------------
+Teams:DEV,QA,SIT,UAT,PERF,PRE-PROD,PROD
+DEV:Development Team
+QA: Quality Assurance
+SIT: System Integration Testing
+UAT: User Application Testing
+PERF: Performance Testing
+PRE-PROD: Pre-Production
+PROD: Production
+----------------------------
+AWS AGENT?
+AWS Agent is an "Agentic AI-Powered Cloud" Operations Sloution 
+Designed to Help Organisation "Manage Trouble Shoot" & Improve 
+they Reliability of they Application.
+-----------------------------
+
+LINUX TORVALDS:
+UNIX->Hardware & Software (Unix OS) Together.
+LINUX->From Sratch Using C Language Based on Unix Principles.
+and also He Invinted git to store this code.
+-----------------------------
+
+SDLC(Software Development Lifecycle)
+{WaterFall VS Agile VS DevOps VS DevSecOps VS AiOps}
+SDLC:
+-----
+->Requirement Analysis
+->Planning
+->Design(General Requirement to Technical Requirement)
+->Implementation
+->Depolyment
+->testing
+->Maintanice.
+===================================
+What is Computer?
+An IP Enabled Device {Laptop,Mobile,TV,Chips..etc}
+IP Enabled Means?
+->Ram
+->Storage
+->OS
+->Processor
+(All This Components Shoulde be Involved in a Device than only
+it is an IP Enabled Device).
+{Server is Only to Host our Application}.
+(Once IP address is came means it is a Part of an Internet).
+-------------------------
+Website Link: https://www.amazon.com//
+https->Protocol for Normal Users.
+Port->443(by Default for https)
+IP->It will come through by DNSIP.
+
+If an Employee or Developer Wants to Login?
+SSH->Secure Shell
+Port->22
+IP,Username and Password.
+
+FIREWALL: Firewall your are accessing an Server it will check whether you 
+have an a proper Authencation.
+FIREWALL: It Checks Inbound and OutBound
+  Inbound->Incoming Traffic(Port,IP,Username & Password)
+    OutBound->Outgoing Traffic
+
+Note:
+-----
+Why OS is Used?
+"To Interact with Hardware"
+  "Kernel is only to Acess Hardware"
+      "Kernel+UI=OS"
+	    {"Kernel is Heart and Brain of an OS"}
+Authencation:
+------------
+What You Know->[Username & Password]
+ What you Have->[RSA,Tokens,Key]
+  What you are->[FingerPrint,Password,facelock]
+
+In Key Pairs We Have an Two Types
+->Public Key .
+ ->Private Key.
+
+
